@@ -1,0 +1,62 @@
+/* Aurora Light – clean and modern theme */
+QMainWindow, QWidget { background: #f6f8fd; color: #203046; }
+
+QFrame#TopBar, QFrame#SideRail, QFrame#Card, QFrame[objectName="Card"] {
+  background: #ffffff;
+  border: 1px solid #e7ebf3;
+  border-radius: 12px;
+}
+QStatusBar { background:#ffffff; border-top:1px solid #e7ebf3; }
+
+QLabel[heading="true"] {
+  font-weight: 800;
+  font-size: 14pt;
+  color: #203046;
+}
+
+QLineEdit, QComboBox, QDateEdit, QSpinBox, QTextEdit {
+  background:#fff; border:1px solid #dbe3ef; border-radius:8px; padding:6px 8px;
+}
+QLineEdit:focus, QComboBox:focus, QDateEdit:focus, QSpinBox:focus, QTextEdit:focus {
+  border:1px solid #4c7df3;
+}
+
+QPushButton {
+  background:#eef2ff; border:1px solid #dce4fb; border-radius:18px; padding:7px 14px;
+}
+QPushButton:hover { background:#e8edff; }
+QPushButton:pressed { background:#dde6ff; }
+
+QPushButton#Primary, QPushButton[objectName="Primary"] {
+  background:#4c7df3; color:#fff; border:1px solid #3f6ae0;
+}
+QPushButton#Success, QPushButton[objectName="Success"] {
+  background:#19c27f; color:#fff; border:1px solid #14a86e;
+}
+QPushButton#Warning, QPushButton[objectName="Warning"] {
+  background:#f5a524; color:#1d1d1d; border:1px solid #e79a1f;
+}
+QPushButton#Danger, QPushButton[objectName="Danger"] {
+  background:#e25555; color:#fff; border:1px solid #cb4a4a;
+}
+
+QHeaderView::section {
+  background:#f2f5ff; border:1px solid #e3e9f7; padding:8px 6px; font-weight:600;
+}
+QTableView {
+  background:#fff; gridline-color:#edf1fa; border:1px solid #e7ebf3; border-radius:10px;
+}
+QTableView::item:selected { background:#e1e9ff; color:#1b2a40; }
+
+QToolButton {
+  color: #203046;
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+QToolButton:hover {
+  background: #eef2ff;
+}
+QToolButton:checked {
+  background: #e7ecff;
+  border: 1px solid #d6defc;
+}

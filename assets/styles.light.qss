@@ -1,0 +1,69 @@
+/* ====== Global Light ====== */
+* { color: #1c2330; font-family: "Segoe UI", "Inter", "Cairo"; }
+QMainWindow { background: #f5f7fb; }
+QMenuBar, QMenu { background: #ffffff; color: #1c2330; }
+QMenu::item:selected { background: #ebf0ff; }
+QStatusBar { background: #f5f7fb; color: #4b5563; }
+
+/* Cards */
+#Card {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.06);
+  border-radius: 14px;
+}
+
+/* Buttons */
+QPushButton {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+QPushButton:hover { background: #f4f6fb; }
+QPushButton:pressed { background: #eef2fb; }
+QPushButton#Primary { background: #3f63f1; color: #fff; border: none; }
+QPushButton#Primary:hover { background: #4d70f3; }
+QPushButton#Success { background: #10b981; color: #fff; border: none; }
+QPushButton#Success:hover { background: #14c190; }
+QPushButton#Warning { background: #f59e0b; color: #fff; border: none; }
+QPushButton#Warning:hover { background: #f5a72a; }
+QPushButton#Danger { background: #ef4444; color: #fff; border: none; }
+QPushButton#Danger:hover { background: #f25b5b; }
+
+/* Inputs */
+QLineEdit, QComboBox, QDateEdit, QTextEdit, QSpinBox, QDoubleSpinBox {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+QComboBox QAbstractItemView { background: #ffffff; selection-background-color: #ebf0ff; }
+
+/* Table */
+QTableWidget, QTableView {
+  background: #ffffff;
+  gridline-color: rgba(0,0,0,0.12);
+  alternate-background-color: #f7f8fc;
+  selection-background-color: #3f63f1;
+  selection-color: #ffffff;
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 10px;
+}
+QHeaderView::section {
+  background: #f1f4fb;
+  color: #1c2330;
+  padding: 6px;
+  border: none;
+  border-right: 1px solid rgba(0,0,0,0.08);
+}
+
+/* ToolButtons (sidebar) */
+QToolButton {
+  padding: 10px 8px;
+  background: transparent;
+  color: #1c2330;
+}
+QToolButton:checked {
+  background: #ebf0ff;
+  border-radius: 12px;
+}

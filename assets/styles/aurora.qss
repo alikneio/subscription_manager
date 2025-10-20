@@ -1,0 +1,78 @@
+/* ===== Base ===== */
+QWidget { background: #0b1220; color: #e6edf3; }
+QLabel[heading="true"] { font: 800 18px "Segoe UI"; color: #e6edf3; }
+#TopBar { background: #0b1220; border: none; }
+#SideRail { background: #0b1220; border: none; }
+#Card {
+  background: #0f172a;
+  border: 1px solid #1d2947;
+  border-radius: 12px;
+}
+
+/* Inputs */
+QLineEdit, QComboBox, QSpinBox, QDateEdit, QTextEdit {
+  background: #0e192e;
+  color: #e6edf3;
+  border: 1px solid #203153;
+  border-radius: 8px;
+  padding: 6px 8px;
+}
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDateEdit:focus, QTextEdit:focus {
+  border-color: #3f63f1;
+}
+
+/* Buttons */
+QPushButton {
+  background: #182440;
+  color: #e6edf3;
+  border: 1px solid #243861;
+  border-radius: 10px;
+  padding: 7px 12px;
+}
+QPushButton:hover { background: #1a2a4a; }
+QPushButton#Primary { background: #3f63f1; border-color: #3f63f1; color: white; }
+QPushButton#Success { background: #15c39a; border-color: #15c39a; color: #0b1220; }
+
+/* Rail buttons */
+QToolButton {
+  background: #101a31;
+  color: #e6edf3;
+  border: 1px solid #1f2e51;
+  border-radius: 12px;
+  padding: 10px 12px;
+}
+QToolButton:hover { background: #142142; }
+QToolButton:checked {
+  background: #1a2a4a;
+  border-color: #3f63f1;
+  box-shadow: none;
+}
+
+/* Tables */
+QHeaderView::section {
+  background: #0e192e;
+  color: #cfe5ff;
+  border: 1px solid #22355d;
+  padding: 6px;
+}
+QTableWidget, QTableView {
+  background: #0f172a;
+  gridline-color: #203153;
+  alternate-background-color: #11203a;
+}
+QTableWidget::item:selected, QTableView::item:selected {
+  background: #1e3563;
+  color: white;
+}
+
+/* Badges / big numbers (dashboard) */
+.bigNumber { font: 800 28px "Segoe UI"; }
+.bigActive  { color: #15c39a; }
+.bigSoon    { color: #f5a524; }
+.bigExpired { color: #e25555; }
+.bigMoney   { color: #4c7df3; }
+.muted { color: rgba(230, 237, 243, .65); }
+
+/* GroupBox titles (لو مستخدمين QGroupBox في subs) */
+QGroupBox::title { color: #e6edf3; subcontrol-origin: margin; left: 10px; padding: 0 3px; }
+QGroupBox { border: 1px solid #1d2947; border-radius: 10px; margin-top: 14px; }
